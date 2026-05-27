@@ -1,0 +1,23 @@
+{
+  "name": "test-email-generator",
+  "version": "1.0.0",
+  "description": "CLI tool for generating sequential email addresses from a template",
+  "type": "module",
+  "bin": {
+    "teg": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node --loader tsx src/index.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "cac": "^6.7.14",
+    "chalk": "^5.4.1",
+    "clipboardy": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.0",
+    "typescript": "^5.7.0"
+  }
+}
